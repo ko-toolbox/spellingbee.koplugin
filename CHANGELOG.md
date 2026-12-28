@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.3.9] - 2026-12-28
+
+### Changed
+- Words with no vowel are no longer answers: PFFT, BRRR, CRWTH, PHPHT in
+  English; PFFT, BRRR, HTTP in French.
+
 ## [1.3.8] - 2026-12-16
 
 ### Changed
